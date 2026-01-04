@@ -1,5 +1,5 @@
 # Airbnb Investment Analysis: Which City is Best for Investment?  
-**New York • London • Paris**
+**New York • London**
 
 ![Airbnb Logo](https://via.placeholder.com/800x400?text=Airbnb+Investment+Analysis)  
 *(Replace with a relevant banner image later)*
