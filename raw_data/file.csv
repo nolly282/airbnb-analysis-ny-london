@@ -1,0 +1,10 @@
+city,bedrooms,avg_sqm,avg_sqft,price_per_sqm_usd_city_centre,price_per_sqm_usd_outside_centre,source_sizes,source_price,date_accessed
+New York,1,65,703,20772,10500,"RentCafe/Yardi Matrix Manhattan averages (updated Dec 2025): https://www.rentcafe.com/average-rent-market-trends/us/ny/manhattan/","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+New York,2,92,995,20772,10500,"RentCafe/Yardi Matrix Manhattan averages (updated Dec 2025)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+New York,3,142,1533,20772,10500,"RentCafe/Yardi Matrix Manhattan averages (updated Dec 2025)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+London,1,46,495,18400,9000,"Estimation QS UK/London averages (2024-2025): https://estimationqs.com/size-of-apartments-in-the-uk/","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+London,2,61,657,18400,9000,"Estimation QS UK/London averages (2024-2025)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+London,3,93,1001,18400,9000,"UK national design standards / London-aligned reports (2025)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+Paris,1,40,431,14230,8346,"ParisRental.com / SeLoger furnished rentals (2025 guide): https://en.parisrental.com/blog/essential-rental-info/the-cost-of-renting-an-apartment-in-paris-in-2025","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+Paris,2,70,753,14230,8346,"ParisRental.com / SeLoger furnished rentals (2025 guide)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
+Paris,3,100,1076,14230,8346,"Lodgis / SeLoger typical furnished 3-bedroom listings (2025)","Numbeo.com city centre and outside centre (accessed Dec 2025)","2025-12-22"
