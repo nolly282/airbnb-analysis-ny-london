@@ -2,7 +2,7 @@
 **New York • London**
 
 ![Airbnb Logo](https://via.placeholder.com/800x400?text=Airbnb+Investment+Analysis)  
-*(Replace with a relevant banner image later)*
+
 
 ## Project Overview
 
